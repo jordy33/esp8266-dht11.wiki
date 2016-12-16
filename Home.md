@@ -1,8 +1,9 @@
 ## Welcome to the esp8266 Wiki!
 How to Install MicroPython on ESP8266
 
-1. Download the .bin file from [here](http://micropython.org/download)
-2. Install terminal for Mac OS [here](https://itunes.apple.com/us/app/serialtools/id611021963?mt=8)
+1. Install Driver [here](http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx)
+2. Download the .bin file from [here](http://micropython.org/download)
+3. Install terminal for Mac OS [here](https://itunes.apple.com/us/app/serialtools/id611021963?mt=8)
 ```objc
 ls /dev/cu.*
 mkvirtualenv esp8266
