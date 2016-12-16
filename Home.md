@@ -12,4 +12,5 @@ pip install esptool
 esptool.py --port /dev/cu.SLAB_USBtoUART erase_flash
 # Turn off/on ESP8266 
 esptool.py --port /dev/cu.SLAB_USBtoUART --baud 460800 write_flash --flash_size=detect 0 esp8266-512k-20161202-v1.8.6-118-ga081b49.bin
+screen /dev/cu.SLAB_USBtoUART 115200
 ```
