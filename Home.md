@@ -1,6 +1,7 @@
 ## Welcome to the esp8266 Wiki!
 How to Install MicroPython on ESP8266
-Download from [here](http://micropython.org/download)
+
+1. Download the .bin file from [here](http://micropython.org/download)
 
 ```objc
 ls /dev/cu.*
