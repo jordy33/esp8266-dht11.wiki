@@ -1,11 +1,12 @@
-Welcome to the esp8266-dht11 wiki!
-
+## Welcome to the esp8266 Wiki!
+How to Install MicroPython on ESP8266
+Download from [here](http://micropython.org/download)
 
 ```objc
 ls /dev/cu.*
 mkvirtualenv esp8266
 pip install esptool
-Download from [here](http://micropython.org/download)
+
 # conect GPI0 to GND
 esptool.py --port /dev/cu.SLAB_USBtoUART erase_flash
 # Turn off/on ESP8266 
