@@ -5,6 +5,7 @@ Welcome to the esp8266-dht11 wiki!
 ls /dev/cu.*
 mkvirtualenv esp8266
 pip install esptool
+# Download from [here](http://micropython.org/download)
 # conect GPI0 to GND
 esptool.py --port /dev/cu.SLAB_USBtoUART erase_flash
 # Turn off/on ESP8266 
