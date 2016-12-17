@@ -29,4 +29,5 @@ screen /dev/cu.SLAB_USBtoUART 115200
 4. Install Ampy
 
 ```objc
-pip install adafruit-ampy```
+pip install adafruit-ampy
+```
