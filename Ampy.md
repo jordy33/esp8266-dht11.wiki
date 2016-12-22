@@ -16,3 +16,6 @@ Scanning i2c devices
 >>> i2c.scan()
 [30, 83, 105, 119]
 ```
+
+Run code:
+`screen /dev/cu.SLAB_USBtoUART 115200`
