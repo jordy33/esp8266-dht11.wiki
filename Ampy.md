@@ -9,3 +9,10 @@ Disable debug:
 import esp
 esp.osdebug(None)
 ```
+Scanning i2c devices
+```objc
+>>> import machine
+>>> i2c=machine.I2C(machine.Pin(2),machine.Pin(0))
+>>> i2c.scan()
+[30, 83, 105, 119]
+```
